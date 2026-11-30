@@ -664,7 +664,7 @@ def cerrar_conversaciones_inactivas(page=0):
                                     contact_id = contact_meta.get("id")
                                     
                                     if contact_id:  # Si `contact_id` existe, se actualiza el interés
-                                        actualizar_interes_en(contact_id, "https://miaclinicasdelamujer.com/gynecologia/")
+                                        actualizar_interes_en(contact_id, "https://mia-therafemina.com/servicios/consulta-ginecologica/")
                                 cerrar_conversacion(conversation.get('id'))
                             except Exception as cerr_error:
                                 print(f"Error al cerrar la conversación {conversation.get('id')}: {str(cerr_error)}")

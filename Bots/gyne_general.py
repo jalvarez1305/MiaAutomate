@@ -236,7 +236,7 @@ def MandarMensajeSaludo(conversation_id,contact_phone,contact_id):
     
     # Actualiza el interes del contacto para que entre al funel
     send_conversation_message(conversation_id,"Esperare 30 segundos antes de enviar el audio de bien venida",True)
-    actualizar_interes_en(contact_id, "https://miaclinicasdelamujer.com/gynecologia")
+    actualizar_interes_en(contact_id, "https://mia-therafemina.com/servicios/consulta-ginecologica/")
     
     # Verificar si la etiqueta ya existe antes de asignarla (evitar duplicados)
     from libs.CW_Conversations import get_conversation_by_id
