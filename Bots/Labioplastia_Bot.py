@@ -53,7 +53,7 @@ def MandarMensajeSaludo(conversation_id,contact_phone,contact_id):
     
     # Actualiza el interes del contacto para que entre al funel
     send_conversation_message(conversation_id,"Esperare 30 segundos antes de enviar el audio de bien venida a labioplastia",True)
-    actualizar_interes_en(contact_id, "https://www.miaclinicasdelamujer.com/labioplastia/")
+    actualizar_interes_en(contact_id, "https://mia-therafemina.com/servicios/labioplastia/")
     actualizar_etiqueta(conversation_id,"labioplastia")
 
     time.sleep(30)

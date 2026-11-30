@@ -183,7 +183,7 @@ def crear_contacto(phone_number):
         "phone_number": phone_number,
         "custom_attributes": {
             "lead_source": "llamada",
-            "interes_en": "https://miaclinicasdelamujer.com/gynecologia",
+            "interes_en": "https://mia-therafemina.com/servicios/consulta-ginecologica/",
             "es_prospecto": "1"
         }
     }
